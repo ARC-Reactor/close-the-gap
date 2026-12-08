@@ -1,0 +1,25 @@
+# Close the Gap - Phase 2: example Dire Wolf config for a Raspberry Pi
+# Copy to ~/direwolf.conf and edit. Full reference: the Dire Wolf User Guide.
+
+# USB sound card (check `arecord -l`; card number may differ)
+ADEVICE plughw:1,0
+ACHANNELS 1
+
+CHANNEL 0
+MYCALL N0CALL-10
+MODEM 1200
+
+# PTT through the optocoupler on a Pi GPIO pin (BCM numbering).
+# Must match the pin you wired in hardware/phase2-radio-interface/.
+PTT GPIO 25
+
+# KISS TCP for wx_beacon.py, AGW for other apps
+KISSPORT 8001
+AGWPORT 8000
+
+# Position beacon every 30 minutes. Use a coarse position (2 decimal places or ambiguity).
+# Replace LAT/LONG with your own. The weather beacon from wx_beacon.py is separate.
+PBEACON delay=1 every=30 overlay=S symbol="digi" lat=36^20.00N long=079^40.00W power=5 height=20 gain=6 comment="Close the Gap" via=WIDE2-1
+
+# Fill-in digipeater (only at the station chosen to digipeat; see phase-2 doc)
+# DIGIPEAT 0 0 ^WIDE1-1$ ^WIDE1-1$

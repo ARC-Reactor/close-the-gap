@@ -1,0 +1,2 @@
+date_utc,time_utc,phase,band,frequency_mhz,mode,from_call,to_call,power_w,report_sent,report_received,result,notes
+2026-01-01,00:00,1,2m,146.520,FM,N0CALL,N0CALL,5,,,example row - delete me,

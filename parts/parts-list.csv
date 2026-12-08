@@ -1,0 +1,62 @@
+order_from,item,phase,qty_to_order,unit_price_usd,line_total_usd,qty_per_station,part_number,price_status,link,notes
+DigiKey,Digital multimeter with continuity beep,Tools,2,30.00,60.00,1,Any auto-ranging DMM,Estimate,https://www.digikey.com/en/products/result?keywords=digital%20multimeter,Used in every phase
+DigiKey,"Solder, 63/37 rosin core, 0.8 mm",Tools,2,12.00,24.00,1,Small spool,Estimate,https://www.digikey.com/en/products/result?keywords=63%2F37%20solder%200.8mm,
+DigiKey,Flux pen and desoldering braid,Tools,2,10.00,20.00,1,,Estimate,https://www.digikey.com/en/products/result?keywords=flux%20pen,
+DigiKey,Flush cutters,Tools,2,8.00,16.00,1,,Estimate,https://www.digikey.com/en/products/result?keywords=flush%20cutter,
+DigiKey,"Resistor assortment, 1/4 W through-hole",0,1,20.00,20.00,,Assortment kit,Estimate,https://www.digikey.com/en/products/result?keywords=resistor%20kit%20through%20hole,"One kit for both of you. Covers 330 Ω, 1 kΩ, 100 kΩ for Phase 0 and Phase 2."
+DigiKey,"Capacitor assortment: 0.01 µF and 0.1 µF ceramic, 10 µF electrolytic",0,1,20.00,20.00,,Assortment kit,Estimate,https://www.digikey.com/en/products/result?keywords=capacitor%20kit,One kit for both of you. Also used in Phase 2.
+DigiKey,NE555P timer IC,0,4,0.51,2.04,2,296-NE555P-ND,Verified,https://www.digikey.com/en/products/detail/texas-instruments/NE555P/277057,One spare each
+DigiKey,8-pin DIP socket,0,4,0.30,1.20,2,,Estimate,https://www.digikey.com/en/products/result?keywords=8%20pin%20dip%20socket,
+DigiKey,10 kΩ panel potentiometer (pitch),0,2,1.50,3.00,1,,Estimate,https://www.digikey.com/en/products/result?keywords=10k%20potentiometer%20panel,
+DigiKey,100 Ω trimmer (volume),0,2,1.00,2.00,1,,Estimate,https://www.digikey.com/en/products/result?keywords=100%20ohm%20trimmer,
+DigiKey,Small 8 Ω speaker,0,2,3.00,6.00,1,,Estimate,https://www.digikey.com/en/products/result?keywords=8%20ohm%20speaker,
+DigiKey,3.5 mm stereo panel jack,0,4,1.50,6.00,2,,Estimate,https://www.digikey.com/en/products/result?keywords=3.5mm%20stereo%20panel%20jack,"Key jack for 0A, paddle jack for 0C. Reused in Phase 3."
+DigiKey,9 V battery snap,0,2,0.75,1.50,1,,Estimate,https://www.digikey.com/en/products/result?keywords=9V%20battery%20snap,Plus a 9 V battery each
+DigiKey,"Perfboard, about 5 × 7 cm",0,6,3.00,18.00,3,,Estimate,https://www.digikey.com/en/products/result?keywords=perfboard,"0A, 0B and the Phase 2 radio interface"
+DigiKey,1N5711 Schottky detector diode,0,2,6.00,12.00,1,1N5711-1-ND,Estimate,https://www.digikey.com/en/products/detail/microchip-technology/1N5711-1/4899004,"Stands in for the 1N34A germanium diode in 0B; DigiKey has little 1N34A stock. Slightly less sensitive. Jameco #2220533 sells the real 1N34A for $2.95."
+DigiKey,Telescoping whip antenna,0,2,5.00,10.00,1,,Estimate,https://www.digikey.com/en/products/result?keywords=telescoping%20antenna,
+DigiKey,Small project box (Hammond 1591 or similar),0,4,6.00,24.00,2,,Estimate,https://www.digikey.com/en/products/result?keywords=hammond%201591,0B meter and the Phase 2 interface
+DigiKey,Raspberry Pi Pico,0,2,4.00,8.00,1,SC0915,Verified,https://www.digikey.com/en/products/detail/raspberry-pi/SC0915/13684020,
+DigiKey,Break-away 0.1 in male headers,0,2,1.00,2.00,1,,Estimate,https://www.digikey.com/en/products/result?keywords=breakaway%20header%200.1,Solder these onto the Pico yourself
+DigiKey,Half-size breadboard and jumper wires,0,2,10.00,20.00,1,,Estimate,https://www.digikey.com/en/products/result?keywords=half%20size%20breadboard,
+DigiKey,"Active piezo buzzer, 3.3 V",0,2,2.00,4.00,1,,Estimate,https://www.digikey.com/en/products/result?keywords=active%20buzzer%203.3V,
+DigiKey,"Tactile pushbuttons, pack",0,1,3.00,3.00,,,Estimate,https://www.digikey.com/en/products/result?keywords=tactile%20switch%20through%20hole,Split the pack
+DigiKey,"5 mm LEDs, assorted",0,1,3.00,3.00,,,Estimate,https://www.digikey.com/en/products/result?keywords=5mm%20led,Split the pack
+DigiKey,PN2222A NPN transistor,0,4,0.40,1.60,2,,Estimate,https://www.digikey.com/en/products/result?keywords=PN2222A,
+DigiKey,Micro-USB data cable,0,2,3.00,6.00,1,,Estimate,https://www.digikey.com/en/products/result?keywords=micro%20usb%20cable,Skip if you have one
+DigiKey,"Raspberry Pi 5, 4 GB",2,2,60.00,120.00,1,SC1111,Estimate,https://www.digikey.com/en/products/result?keywords=SC1111,"A Pi 4 (2 GB) is enough and cheaper; see docs/phase-2-aprs.md. Skip if you have a Pi 3B+/4 or a Linux laptop."
+DigiKey,Raspberry Pi 27 W USB-C power supply,2,2,12.00,24.00,1,,Estimate,https://www.digikey.com/en/products/result?keywords=raspberry%20pi%2027W%20power%20supply,"Pi 5 only; a Pi 4 uses the 15 W (3 A) supply"
+DigiKey,"microSD card, 32 GB",2,2,10.00,20.00,1,,Estimate,https://www.digikey.com/en/products/result?keywords=microsd%2032GB,
+DigiKey,Adafruit USB audio adapter (CM108-type),2,2,4.95,9.90,1,1528-1475-ND,Verified,https://www.digikey.com/en/products/detail/adafruit-industries-llc/1475/7244940,Adafruit list price
+DigiKey,Triad TY-145P 600:600 audio transformer,2,4,5.50,22.00,2,237-1121-ND,Estimate,https://www.digikey.com/en/products/detail/triad-magnetics/TY-145P/242643,"Receive and transmit isolation. If backordered, Jameco #630459 has it at $5.45."
+DigiKey,PC817 optocoupler,2,4,0.27,1.08,2,PC817X2NSZ9F-ND,Verified,https://www.digikey.com/short/4wjmmnnn,PTT keying; one spare each
+DigiKey,10 kΩ trimmer (transmit level),2,2,1.00,2.00,1,,Estimate,https://www.digikey.com/en/products/result?keywords=10k%20trimmer,
+DigiKey,Adafruit BME280 sensor breakout,2,2,14.95,29.90,1,1528-1359-ND,Verified,https://www.digikey.com/en/products/detail/adafruit-industries-llc/2652/5604372,
+DigiKey,"Clip-on ferrite chokes, pack",2,1,10.00,10.00,,,Estimate,https://www.digikey.com/en/products/result?keywords=clip%20on%20ferrite,Split the pack
+DigiKey,"12 V 2 A DC adapter, 2.1 mm plug",3,2,12.00,24.00,1,,Estimate,https://www.digikey.com/en/products/result?keywords=12V%202A%20wall%20adapter%202.1mm,"Gives about 4 W from the QCX-mini; a 13.8 V supply gives the full 5 W"
+DigiKey,5 V 1 A DC adapter,4,2,8.00,16.00,1,,Estimate,https://www.digikey.com/en/products/result?keywords=5V%201A%20wall%20adapter,Powers the U3S. Never connect 12 V to it.
+DigiKey,BNC panel jack,4,2,3.00,6.00,1,,Estimate,https://www.digikey.com/en/products/result?keywords=BNC%20panel%20jack%2050%20ohm,U3S RF output
+QRP Labs,"QCX-mini 5 W CW transceiver kit, 40 m",3,2,69.00,138.00,1,QCX-mini,Verified,https://shop.qrp-labs.com/qcxmini,Pick the 40 m filter. One shop page showed $57.79; confirm in the cart.
+QRP Labs,QCX-mini aluminium enclosure,3,2,20.00,40.00,1,Option on kit page,Verified,https://shop.qrp-labs.com/qcxmini,
+QRP Labs,25 MHz TCXO module,3,2,8.25,16.50,1,Option on kit page,Verified,https://shop.qrp-labs.com/qcxmini,Optional; better frequency stability
+QRP Labs,2.1 mm power plug with 20 cm wire,3,2,1.00,2.00,1,Option on kit page,Verified,https://shop.qrp-labs.com/qcxmini,
+QRP Labs,50 Ω 20 W dummy load kit,3,2,8.50,17.00,1,Option on kit page,Verified,https://shop.qrp-labs.com/qcxmini,Also used for the Phase 2 PTT test and Phase 4
+QRP Labs,Ultimate3S (U3S) WSPR kit with 10 m low-pass filter,4,2,35.99,71.98,1,U3S,Verified,https://shop.qrp-labs.com/U3S,Pick 10 m as the included filter
+QRP Labs,QLG2 GPS receiver kit,4,2,23.00,46.00,1,Option on U3S page,Verified,https://shop.qrp-labs.com/U3S,Optional; keeps WSPR timing and frequency accurate
+DX Engineering,"Balun and center insulator, 1:1, BNC female",3,2,49.99,99.98,1,DXE-LPB1-B,Verified,https://www.dxengineering.com/part/dx-engineering/dxe-lpb1-b/8570467,"In Phase 4, add the 10 m wires to the same balun as a fan dipole. Not for permanent outdoor use unless enclosed."
+DX Engineering,"RG-8X coax, 50 ft, BNC male both ends",3,2,65.99,131.98,1,DXE-8XDB050,Verified,https://www.dxengineering.com/parts/dxe-8xdb050,Fits the QCX-mini and the balun with no adapters
+DX Engineering,"14 AWG stranded antenna wire, 250 ft",3,1,57.99,57.99,,DXE-VIZ14-Y250,Verified,https://www.dxengineering.com/parts/dxe-viz14-y250,Enough for both stations' 40 m and 10 m dipoles (about 180 ft)
+DX Engineering,"Wire antenna end insulators, pack of 8",3,1,13.99,13.99,,DXE-UWA-END-KIT,Verified,https://www.dxengineering.com/part/dx-engineering/dxe-uwa-end-kit/2092216/recommendedparts/part-type/wire,"Four each, for both dipoles"
+DX Engineering,Short RG-58 jumper plus adapter to your HT,1,2,15.00,30.00,1,Match your HT's connector,Estimate,,Yagi to radio. Most HTs are SMA.
+Local hardware store,"Paracord or Dacron rope, 100 ft",3,1,15.00,15.00,,,Estimate,,Hangs both dipoles
+R&L Electronics,NanoVNA-H4 antenna analyzer,1,1,90.00,90.00,,NanoVNA-H4,Estimate,https://www.randl.com,"One to share. Used in Phases 1, 3 and 4. Buy official Hugen units."
+R&L Electronics,tinySA spectrum analyzer (basic model),3,1,65.00,65.00,,tinySA,Estimate,https://tinysa.org/wiki/pmwiki.php?n=Main.Buying,One to share. Basic covers the 7–84 MHz harmonic checks.
+R&L Electronics,"30 dB SMA attenuator, 2 W or more",3,1,20.00,20.00,,,Estimate,,Protects the tinySA during harmonic checks
+R&L Electronics,SMA-to-BNC adapter set,1,1,10.00,10.00,,,Estimate,,
+RTL-SDR Blog store,RTL-SDR Blog V4 with dipole antenna kit,2,2,50.00,100.00,1,RTL-SDR Blog V4,Estimate,https://www.rtl-sdr.com/buy-rtl-sdr-dvb-t-dongles/,"Phase 2 loopback and Phase 4 WSPR receive. Launched at $39.95 with antennas; dongle alone now lists at $44.95."
+PINE64,Pinecil V2 soldering iron,Tools,2,25.99,51.98,1,Pinecil V2,Verified,https://pine64.com/?p=158078,Community price. Runs from a USB-C PD charger or a 12–24 V barrel supply.
+Home Depot / Harbor Freight,1/2 in Schedule 40 PVC pipe,1,2,3.00,6.00,1,,Estimate,https://nt1k.com/vhf-3el-tape-measure-yag,Prices from NT1K's build list
+Home Depot / Harbor Freight,1/2 in PVC cross tee,1,6,1.50,9.00,3,,Estimate,https://nt1k.com/vhf-3el-tape-measure-yag,
+Home Depot / Harbor Freight,1/2 in PVC cap,1,4,0.40,1.60,2,,Estimate,https://nt1k.com/vhf-3el-tape-measure-yag,
+Home Depot / Harbor Freight,Small stainless hose clamps,1,12,1.00,12.00,6,,Estimate,https://nt1k.com/vhf-3el-tape-measure-yag,
+Home Depot / Harbor Freight,"Steel tape measure, 1 in wide",1,2,3.00,6.00,1,,Estimate,https://nt1k.com/vhf-3el-tape-measure-yag,Harbor Freight per NT1K
